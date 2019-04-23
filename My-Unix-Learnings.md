@@ -4,4 +4,4 @@
 
 2. How to find delete the empty lines from a file?
 
-```sed -i '/^$/d' file.txt
+```sed -i '/^$/d' file.txt```
