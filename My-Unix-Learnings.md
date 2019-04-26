@@ -5,3 +5,7 @@
 2. How to find delete the empty lines from a file?
 
 ```sed -i '/^$/d' file.txt```
+
+3. How to find the most recent command that contains a particular word "foo"?
+
+``` !?foo ```
