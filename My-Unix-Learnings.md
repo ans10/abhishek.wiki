@@ -9,3 +9,7 @@
 3. How to find the most recent command that contains a particular word "foo"?
 
 ``` !?foo ```
+
+4. How to get the last column of the csv file ?
+
+``` awk -F "," '{print $NF}' csv_file ```
